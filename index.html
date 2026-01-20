@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradutor DevClub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> <!-- Corpo do documento -->
+    <div class="caixa-maior"> <!-- Contêiner principal -->
+
+
+        <div> <!-- Contêiner de entrada -->
+            <textarea class="input-texto"></textarea> <!-- Área de texto para entrada -->
+            <!--input e entrada de texto-->
+            <div class="controle">
+            <select class="idioma"> <!-- Menu suspenso para seleção de idioma -->
+                <option value="en">Inglês</option>
+                <option value="es">Espanhol</option>
+                <option value="fr">Francês</option>
+                <option value="de">Alemão</option>
+                <option value="it">Italiano</option>
+                <option value="ja">Japonês</option>
+            </select>
+            
+
+            <button onclick="traduzir()">
+                <img src="img/traduzir.svg" alt="">
+            </button> <!-- Botão para iniciar a tradução -->
+            <button onclick="ouvirVoz()">
+                <img src="/img/microfone.svg" alt="">
+            </button> <!-- Botão para ativar o microfone -->
+
+        </div> <!-- Fim do contêiner de entrada -->
+
+        <div class="resultado"> <!-- Contêiner de saída -->
+            <h3 class="titulo-traduçao">Tradução</h3> <!-- Cabeçalho para a seção de tradução -->
+            <p class="traduçao">A traduçao aparecera aqui</p> <!-- Parágrafo para exibir a tradução -->
+        </div> <!-- Fim do contêiner de saída -->
+
+    </div> <!-- Fim do contêiner principal -->
+</body><!-- Fim do corpo do documento -->
+
+<script src="script.js"></script>
+
+</html>

@@ -1,0 +1,114 @@
+
+/*
+seletor = propriedade: valor; p, button, h3, div....
+
+propriedade = color/ height, width, background-color, font-size....
+
+valor = red, 20px, #fff, 1.5em....
+
+classes = sao apelidos para diferenciar os elementos html
+    sempre vai na tag de abertura
+    ex: <div class="caixa-verde">
+*/
+
+/* GRANDES PROJETOS E EMPRESSAS
+    - COMO COMEÇAR DO JEITO CERTO
+CSS- * RESET 
+    - ZERAR OS ESTILOS PADRÕES DO NAVEGADOR
+    - MARGENS, PADDING, FONTES, ETC.
+
+
+*/ 
+
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; /* inclui bordas e espaçamentos no tamanho total do elemento */
+    font-family: Arial, Helvetica, sans-serif; /* fonte padrão */
+
+}
+
+body {
+    background-image: url("img/mapa.jpg"); /* imagem de fundo */
+    background-size: cover; /* tamanho do fundo */
+    background-position: center; /* posição do fundo */
+    height: 100vw; /* altura da tela */
+
+    display: flex; /* flexbox , flexivel */
+    align-items: center; /* alinha no centro vertical */
+    justify-content: center; /* alinha no centro horizontal */
+}
+
+
+.caixa-maior {
+    background-color: black; /* cor de fundo */
+    width: 450px; /* largura */
+    border-radius: 25px; /* borda arredondada */
+    padding: 20px; /* espaçamento interno */
+}
+
+.input-texto {
+    width: 100%; /* largura total */
+    height: 100px; /* altura */
+    border: none; /* sem borda */
+    outline: none; /* sem contorno */
+    background-color: #ffffff1a; /* cor de fundo com transparência */
+    border-radius: 15px; /* borda arredondada */
+    color: #fff; /* cor do texto */
+    font-size: 16px; /* tamanho da fonte */
+    padding: 15px; /* espaçamento interno */
+}
+
+.idioma {
+    width: 100%; /* largura total */
+    border: none; /* sem borda */
+    border-radius: 20px; /* borda arredondada */
+    outline: none; /* sem contorno */
+    padding: 10px; /* espaçamento interno */
+    background-color: #ffffff1a; /* cor de fundo com transparência */
+    color: #fff;
+}
+.idioma option { /* estiliza as opções do menu suspenso */
+    background-color: #000; /* cor de fundo das opções */
+    color: #fff; /* cor do texto das opções */
+}
+
+button {
+    border: none; /* sem borda */
+    padding: 10px; /* espaçamento interno */
+    background-color: #ffffff1a;
+    border-radius: 50%; /* borda arredondada */
+    cursor:  pointer; /* cursor de mãozinha */
+}
+
+button:hover {
+    background-color: #ffffff33; /* cor de fundo ao passar o mouse */
+    transform: translateY(-2px); /* levanta o botão */
+    transition: all 0.3s ease; /* transição suave */
+}
+
+.controle {
+    display: flex; /* flexbox */
+    align-items: center; /* alinha no centro vertical */
+    gap: 10px; /* espaçamento entre os elementos */
+    margin-top: 15px; /* margem superior */
+    margin-bottom: 20px; /* margem inferior */
+}
+
+.resultado {
+    padding: 15px; /* espaçamento interno */
+    background-color: #ffffff1a;
+    border-radius: 15px; /* borda arredondada */
+
+}
+
+.titulo-traduçao {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 10px; /* margem inferior */
+}
+
+.traduçao {
+    color: white;
+    font-size: 18px;
+}
